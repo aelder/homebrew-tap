@@ -5,7 +5,7 @@ Homebrew formulae for projects maintained by
 
 ## Install `vh22-top`
 
-`vh22-top` is a VerusHash 2.2 terminal miner for Apple silicon Macs.
+`vh22-top` is a VerusHash terminal miner for Apple silicon Macs.
 
 ```bash
 brew install --cask aelder/tap/vh22-top && vh22-top

@@ -1,10 +1,10 @@
 cask "vh22-top" do
-  version "1.1.2"
-  sha256 "5530ad8430a0f240ce2389fd88c906df774575d1dd2a3692d0c9c3e354ef42fd"
+  version "1.2.0"
+  sha256 "bf71c5113ee594dcbee7cd18ffe756e7b243d6f0174a9e6dc98443a6f0459f9a"
 
   url "https://github.com/aelder/walled-garden-hasher/releases/download/v#{version}/walled-garden-hasher-v#{version}-macos-arm64.tar.gz"
   name "The Walled Garden Hasher"
-  desc "VerusHash 2.2 miner for Apple silicon"
+  desc "VerusHash miner for Apple silicon"
   homepage "https://github.com/aelder/walled-garden-hasher"
 
   depends_on arch: :arm64
