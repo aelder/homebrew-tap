@@ -21,6 +21,9 @@ jobs:
           brew tap-new aelder/tap
           mkdir -p "$(brew --repository aelder/tap)/Casks"
           cp Casks/vh22-top.rb "$(brew --repository aelder/tap)/Casks/"
+          # Homebrew refuses to load casks from a tap it has not been told to
+          # trust. This runner's copy of the tap is the checkout under test.
+          brew trust aelder/tap
 
       - name: Audit
         run: brew audit --strict --cask aelder/tap/vh22-top
