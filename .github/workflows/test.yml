@@ -33,6 +33,10 @@ jobs:
 
       - name: Test
         run: |
-          test "$(vh22-top --version)" = "vh22-top 1.3.0"
+          # The cask is the single place the version is written down.
+          version="$(sed -n 's/^  version "\(.*\)"$/\1/p' Casks/vh22-top.rb)"
+          test -n "$version" || { echo "no version found in the cask"; exit 1; }
+          echo "cask version $version, installed: $(vh22-top --version)"
+          test "$(vh22-top --version)" = "vh22-top $version"
           installed="$(ruby -e 'puts File.realpath(ARGV[0])' "$(command -v vh22-top)")"
           test -f "$(dirname "$installed")/news.md"
