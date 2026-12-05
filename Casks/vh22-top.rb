@@ -1,6 +1,6 @@
 cask "vh22-top" do
-  version "1.2.0"
-  sha256 "bf71c5113ee594dcbee7cd18ffe756e7b243d6f0174a9e6dc98443a6f0459f9a"
+  version "1.3.0"
+  sha256 "57836fd0e91b28f276adcbe4ec37f07de215d82b051fca0b9cf00e38789a57d4"
 
   url "https://github.com/aelder/walled-garden-hasher/releases/download/v#{version}/walled-garden-hasher-v#{version}-macos-arm64.tar.gz"
   name "The Walled Garden Hasher"
